@@ -1,0 +1,32 @@
+# Terraform state — NEVER commit these
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Plan files — contain sensitive data
+tfplan
+*.tfplan
+
+# Sensitive variable files
+*.tfvars.json
+secrets.tfvars
+*secrets*
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash log files
+crash.log
+crash.*.log
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
